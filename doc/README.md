@@ -37,7 +37,7 @@ $ git config --global user.email "tu@correo.com"`
 `$ mkdir doc provision
 $ touch doc/README.md
 $ git add .
-$ git commit -m "Empezar el README"
+$ git commit -m "Empezar el README"`
 
 ---
  
