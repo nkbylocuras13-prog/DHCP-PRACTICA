@@ -1,0 +1,14 @@
+Dec 07 12:46:55 server dhcpd[2148]: DHCPDISCOVER from 08:00:27:aa:aa:01 via eth2
+Dec 07 12:46:55 server dhcpd[2148]: DHCPOFFER on 192.168.57.111 to 08:00:27:aa:aa:01 via eth2
+Dec 07 12:46:55 server dhcpd[2148]: DHCPREQUEST for 192.168.57.111 (192.168.57.10) from 08:00:27:aa:aa:01 via eth2
+Dec 07 12:46:55 server dhcpd[2148]: DHCPACK on 192.168.57.111 to 08:00:27:aa:aa:01 via eth2
+Dec 07 12:47:37 server dhcpd[2148]: DHCPRELEASE of 192.168.57.111 from 08:00:27:aa:aa:01 via eth2 (not found)
+Dec 07 12:47:42 server dhcpd[2148]: DHCPDISCOVER from 08:00:27:aa:aa:01 via eth2
+Dec 07 12:47:42 server dhcpd[2148]: DHCPOFFER on 192.168.57.111 to 08:00:27:aa:aa:01 via eth2
+Dec 07 12:47:42 server dhcpd[2148]: DHCPREQUEST for 192.168.57.111 (192.168.57.10) from 08:00:27:aa:aa:01 via eth2
+Dec 07 12:47:42 server dhcpd[2148]: DHCPACK on 192.168.57.111 to 08:00:27:aa:aa:01 via eth2
+Dec 07 12:47:52 server dhcpd[2148]: DHCPRELEASE of 192.168.57.111 from 08:00:27:aa:aa:01 via eth2 (not found)
+Dec 07 12:47:58 server dhcpd[2148]: DHCPDISCOVER from 08:00:27:aa:aa:01 via eth2
+Dec 07 12:47:58 server dhcpd[2148]: DHCPOFFER on 192.168.57.111 to 08:00:27:aa:aa:01 via eth2
+Dec 07 12:47:58 server dhcpd[2148]: DHCPREQUEST for 192.168.57.111 (192.168.57.10) from 08:00:27:aa:aa:01 via eth2
+Dec 07 12:47:58 server dhcpd[2148]: DHCPACK on 192.168.57.111 to 08:00:27:aa:aa:01 via eth2
